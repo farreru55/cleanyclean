@@ -56,9 +56,7 @@ cargo test
 
 ## Windows executable
 
-The GitHub Actions workflow builds `cleanyclean.exe` on Windows. To run it manually, open **Actions**, choose **Build Windows executable**, and select **Run workflow**. Download the `cleanyclean-windows-x86_64` artifact from the completed run.
-
-Pushing a version tag such as `v0.1.0` runs the same workflow. The artifact is kept for 30 days; this workflow does not create a GitHub Release.
+Download the Windows executable from the [Releases page](https://github.com/farreru55/cleanyclean/releases).
 
 ## Add a custom type
 
