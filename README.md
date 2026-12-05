@@ -54,6 +54,12 @@ Run the tests with:
 cargo test
 ```
 
+## Windows executable
+
+The GitHub Actions workflow builds `cleanyclean.exe` on Windows. To run it manually, open **Actions**, choose **Build Windows executable**, and select **Run workflow**. Download the `cleanyclean-windows-x86_64` artifact from the completed run.
+
+Pushing a version tag such as `v0.1.0` runs the same workflow. The artifact is kept for 30 days; this workflow does not create a GitHub Release.
+
 ## Add a custom type
 
 Open **Add custom type**, enter a name and one or more target folder names, then optionally enter marker files. Separate multiple folder names or markers with commas. Marker patterns such as `*.csproj` match files by extension.
